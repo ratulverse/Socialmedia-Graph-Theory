@@ -1,0 +1,7 @@
+.ipynb_checkpoints
+.DS_Store
+.vscode
+jupyter_notebook_config.py
+__pycache__/
+*.pyc
+jupyterTest.ipynb
